@@ -1,0 +1,599 @@
+09:52:29.934 [main] DEBUG io.netty.buffer.PooledByteBufAllocator - -Dio.netty.allocator.cacheTrimIntervalMillis: 0
+09:52:29.956 [main] DEBUG io.netty.buffer.PooledByteBufAllocator - -Dio.netty.allocator.useCacheForAllThreads: false
+09:52:29.957 [main] DEBUG io.netty.buffer.PooledByteBufAllocator - -Dio.netty.allocator.maxCachedByteBuffersPerChunk: 1023
+09:52:30.019 [main] DEBUG io.netty.buffer.ByteBufUtil - -Dio.netty.allocator.type: pooled
+09:52:30.019 [main] DEBUG io.netty.buffer.ByteBufUtil - -Dio.netty.threadLocalDirectBufferSize: 0
+09:52:30.020 [main] DEBUG io.netty.buffer.ByteBufUtil - -Dio.netty.maxThreadLocalCharBufferSize: 16384
+09:52:31.114 [Forwarding newSession on session null to remote] DEBUG io.netty.channel.DefaultChannelId - -Dio.netty.processId: 1188 (auto-detected)
+09:52:31.129 [Forwarding newSession on session null to remote] DEBUG io.netty.util.NetUtil - -Djava.net.preferIPv4Stack: false
+09:52:31.132 [Forwarding newSession on session null to remote] DEBUG io.netty.util.NetUtil - -Djava.net.preferIPv6Addresses: false
+09:52:31.173 [Forwarding newSession on session null to remote] DEBUG io.netty.util.NetUtilInitializations - Loopback interface: lo (Software Loopback Interface 1, 127.0.0.1)
+09:52:31.180 [Forwarding newSession on session null to remote] DEBUG io.netty.util.NetUtil - Failed to get SOMAXCONN from sysctl and file \proc\sys\net\core\somaxconn. Default: 200
+09:52:31.271 [Forwarding newSession on session null to remote] DEBUG io.netty.channel.DefaultChannelId - -Dio.netty.machineId: 9c:ad:97:ff:fe:02:76:19 (auto-detected)
+09:52:31.512 [AsyncHttpClient-1-2] DEBUG io.netty.buffer.AbstractByteBuf - -Dio.netty.buffer.checkAccessible: true
+09:52:31.524 [AsyncHttpClient-1-2] DEBUG io.netty.buffer.AbstractByteBuf - -Dio.netty.buffer.checkBounds: true
+09:52:31.537 [AsyncHttpClient-1-2] DEBUG io.netty.util.ResourceLeakDetectorFactory - Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@661d3dd5
+09:52:31.686 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener - Using new Channel '[id: 0x9e3c1cb2, L:/127.0.0.1:49950 - R:localhost/127.0.0.1:9156]' for 'POST' to '/session'
+09:52:31.734 [AsyncHttpClient-1-2] DEBUG io.netty.util.Recycler - -Dio.netty.recycler.maxCapacityPerThread: 4096
+09:52:31.736 [AsyncHttpClient-1-2] DEBUG io.netty.util.Recycler - -Dio.netty.recycler.ratio: 8
+09:52:31.737 [AsyncHttpClient-1-2] DEBUG io.netty.util.Recycler - -Dio.netty.recycler.chunkSize: 32
+09:52:31.739 [AsyncHttpClient-1-2] DEBUG io.netty.util.Recycler - -Dio.netty.recycler.blocking: false
+09:52:31.747 [AsyncHttpClient-1-2] DEBUG io.netty.util.Recycler - -Dio.netty.recycler.batchFastThreadLocalOnly: true
+09:52:33.504 [AsyncHttpClient-1-2] DEBUG io.netty.handler.codec.compression.Brotli - brotli4j not in the classpath; Brotli support will be unavailable.
+09:52:33.514 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Length: 336
+Content-Type: application/json; charset=utf-8
+host: localhost:9156
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 867
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:52:33.566 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:9156 for channel [id: 0x9e3c1cb2, L:/127.0.0.1:49950 - R:localhost/127.0.0.1:9156]
+09:52:33.973 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:9156 : 1
+09:52:33.998 [AsyncHttpClient-1-3] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener - Using new Channel '[id: 0xd14a3187, L:/127.0.0.1:49962 - R:localhost/127.0.0.1:49951]' for 'GET' to '/json/version'
+09:52:34.028 [AsyncHttpClient-1-3] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /json/version HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+host: localhost:49951
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Security-Policy: frame-ancestors 'none'
+Content-Length: 425
+Content-Type: application/json; charset=UTF-8
+
+09:52:34.031 [AsyncHttpClient-1-3] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:49951 for channel [id: 0xd14a3187, L:/127.0.0.1:49962 - R:localhost/127.0.0.1:49951]
+09:52:34.108 [main] DEBUG io.netty.util.internal.ThreadLocalRandom - -Dio.netty.initialSeedUniquifier: 0x6838f61e87c0dd5a
+09:52:34.123 [AsyncHttpClient-1-4] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener - Using new Channel '[id: 0xc9490346, L:/127.0.0.1:49963 - R:localhost/127.0.0.1:49951]' for 'GET' to '/devtools/browser/a0ef8e1c-668a-4dd8-a821-bb5eae430d14'
+09:52:34.143 [AsyncHttpClient-1-4] DEBUG org.asynchttpclient.netty.handler.WebSocketHandler - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /devtools/browser/a0ef8e1c-668a-4dd8-a821-bb5eae430d14 HTTP/1.1
+upgrade: websocket
+connection: upgrade
+sec-websocket-key: iZ0ZnvA6xQohLqIq/+J5vw==
+sec-websocket-version: 13
+origin: http://localhost:49951
+host: localhost:49951
+accept: */*
+user-agent: AHC/2.1
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 101 WebSocket Protocol Handshake
+Upgrade: WebSocket
+Connection: Upgrade
+Sec-WebSocket-Accept: b1/Q9kJFmVcv393GeSGCH+NZ6i4=
+
+09:52:34.354 [Forwarding deleteAllCookies on session 7bcd6bf265e720fccb8b8e623d066719 to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x9e3c1cb2, L:/127.0.0.1:49950 - R:localhost/127.0.0.1:9156]' for 'DELETE' to 'http://localhost:9156/session/7bcd6bf265e720fccb8b8e623d066719/cookie'
+09:52:34.356 [Forwarding deleteAllCookies on session 7bcd6bf265e720fccb8b8e623d066719 to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x9e3c1cb2, L:/127.0.0.1:49950 - R:localhost/127.0.0.1:9156] for DELETE '/session/7bcd6bf265e720fccb8b8e623d066719/cookie'
+09:52:34.420 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+DELETE /session/7bcd6bf265e720fccb8b8e623d066719/cookie HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Type: application/json; charset=utf-8
+host: localhost:9156
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 14
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:52:34.422 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:9156 for channel [id: 0x9e3c1cb2, L:/127.0.0.1:49950 - R:localhost/127.0.0.1:9156]
+09:52:34.446 [Forwarding setTimeout on session 7bcd6bf265e720fccb8b8e623d066719 to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x9e3c1cb2, L:/127.0.0.1:49950 - R:localhost/127.0.0.1:9156]' for 'POST' to 'http://localhost:9156/session/7bcd6bf265e720fccb8b8e623d066719/timeouts'
+09:52:34.447 [Forwarding setTimeout on session 7bcd6bf265e720fccb8b8e623d066719 to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x9e3c1cb2, L:/127.0.0.1:49950 - R:localhost/127.0.0.1:9156] for POST '/session/7bcd6bf265e720fccb8b8e623d066719/timeouts'
+09:52:34.457 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session/7bcd6bf265e720fccb8b8e623d066719/timeouts HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Length: 23
+Content-Type: application/json; charset=utf-8
+host: localhost:9156
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 14
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:52:34.458 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:9156 for channel [id: 0x9e3c1cb2, L:/127.0.0.1:49950 - R:localhost/127.0.0.1:9156]
+09:52:34.480 [Forwarding get on session 7bcd6bf265e720fccb8b8e623d066719 to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x9e3c1cb2, L:/127.0.0.1:49950 - R:localhost/127.0.0.1:9156]' for 'POST' to 'http://localhost:9156/session/7bcd6bf265e720fccb8b8e623d066719/url'
+09:52:34.481 [Forwarding get on session 7bcd6bf265e720fccb8b8e623d066719 to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x9e3c1cb2, L:/127.0.0.1:49950 - R:localhost/127.0.0.1:9156] for POST '/session/7bcd6bf265e720fccb8b8e623d066719/url'
+09:52:35.072 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:49951 : 1
+09:52:36.170 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:49951 : 1
+09:52:37.271 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:49951 : 1
+09:52:38.377 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:49951 : 1
+09:52:39.472 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:49951 : 1
+09:52:40.573 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:49951 : 1
+09:52:41.669 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:49951 : 1
+09:52:42.769 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:49951 : 1
+09:52:43.870 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:49951 : 1
+09:52:44.969 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:49951 : 1
+09:52:45.784 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session/7bcd6bf265e720fccb8b8e623d066719/url HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Length: 61
+Content-Type: application/json; charset=utf-8
+host: localhost:9156
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 14
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:52:45.788 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:9156 for channel [id: 0x9e3c1cb2, L:/127.0.0.1:49950 - R:localhost/127.0.0.1:9156]
+09:52:45.813 [Forwarding maximizeCurrentWindow on session 7bcd6bf265e720fccb8b8e623d066719 to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x9e3c1cb2, L:/127.0.0.1:49950 - R:localhost/127.0.0.1:9156]' for 'POST' to 'http://localhost:9156/session/7bcd6bf265e720fccb8b8e623d066719/window/maximize'
+09:52:45.829 [Forwarding maximizeCurrentWindow on session 7bcd6bf265e720fccb8b8e623d066719 to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x9e3c1cb2, L:/127.0.0.1:49950 - R:localhost/127.0.0.1:9156] for POST '/session/7bcd6bf265e720fccb8b8e623d066719/window/maximize'
+09:52:46.073 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:49951 : 1
+09:52:47.171 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:49951 : 1
+09:52:48.310 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:49951 : 1
+09:52:49.410 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:49951 : 1
+09:52:49.438 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session/7bcd6bf265e720fccb8b8e623d066719/window/maximize HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Length: 3
+Content-Type: application/json; charset=utf-8
+host: localhost:9156
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:52:49.440 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:9156 for channel [id: 0x9e3c1cb2, L:/127.0.0.1:49950 - R:localhost/127.0.0.1:9156]
+09:52:50.501 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:49951 : 1
+09:52:50.502 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:9156 : 1
+09:52:51.146 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@4667c4c1: 310 ms
+09:52:51.212 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@1e1b061: 64 ms
+09:52:51.300 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@77ab22be: 87 ms
+09:52:51.381 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@42aae04d: 80 ms
+09:52:51.434 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@3456558: 52 ms
+09:52:51.435 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@2dfb885e: 0 ms
+09:55:59.770 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Eternity\AppData\Local\Temp\testng-eclipse--1369914531\testng-customsuite.xml"
+09:56:02.310 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 7 ms.
+09:56:02.361 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 16 ms.
+09:56:02.438 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:56:02.444 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:56:02.468 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:56:02.469 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:56:02.529 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:56:02.536 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:56:02.586 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 16 ms.
+09:56:02.641 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 53 ms.
+09:56:02.658 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+09:56:02.664 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+09:56:02.672 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:56:02.675 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:56:02.684 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:56:02.687 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:56:02.717 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:56:02.719 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:56:02.723 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:56:02.726 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:56:02.748 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:56:02.750 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:56:02.752 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:56:02.753 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:56:02.761 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+09:56:02.767 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+09:56:02.775 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:56:02.778 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:56:02.781 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:56:02.783 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+09:56:02.824 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Eternity\AppData\Local\Temp\testng-eclipse--1369914531\testng-customsuite.xml
+
+09:56:02.950 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 18 ms.
+09:56:05.663 [main] DEBUG io.netty.util.internal.logging.InternalLoggerFactory - Using SLF4J as the default logging framework
+09:56:05.694 [main] DEBUG io.netty.util.ResourceLeakDetector - -Dio.netty.leakDetection.level: simple
+09:56:05.695 [main] DEBUG io.netty.util.ResourceLeakDetector - -Dio.netty.leakDetection.targetRecords: 4
+09:56:05.728 [main] DEBUG io.netty.util.ResourceLeakDetectorFactory - Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@62d0ac62
+09:56:05.826 [main] DEBUG io.netty.util.internal.PlatformDependent0 - -Dio.netty.noUnsafe: false
+09:56:05.827 [main] DEBUG io.netty.util.internal.PlatformDependent0 - Java version: 17
+09:56:05.836 [main] DEBUG io.netty.util.internal.PlatformDependent0 - sun.misc.Unsafe.theUnsafe: available
+09:56:05.841 [main] DEBUG io.netty.util.internal.PlatformDependent0 - sun.misc.Unsafe.copyMemory: available
+09:56:05.844 [main] DEBUG io.netty.util.internal.PlatformDependent0 - sun.misc.Unsafe.storeFence: available
+09:56:05.848 [main] DEBUG io.netty.util.internal.PlatformDependent0 - java.nio.Buffer.address: available
+09:56:05.856 [main] DEBUG io.netty.util.internal.PlatformDependent0 - direct buffer constructor: unavailable: Reflective setAccessible(true) disabled
+09:56:05.860 [main] DEBUG io.netty.util.internal.PlatformDependent0 - java.nio.Bits.unaligned: available, true
+09:56:05.869 [main] DEBUG io.netty.util.internal.PlatformDependent0 - jdk.internal.misc.Unsafe.allocateUninitializedArray(int): unavailable: class io.netty.util.internal.PlatformDependent0$7 cannot access class jdk.internal.misc.Unsafe (in module java.base) because module java.base does not export jdk.internal.misc to unnamed module @2f333739
+09:56:05.875 [main] DEBUG io.netty.util.internal.PlatformDependent0 - java.nio.DirectByteBuffer.<init>(long, int): unavailable
+09:56:05.876 [main] DEBUG io.netty.util.internal.PlatformDependent - sun.misc.Unsafe: available
+09:56:05.886 [main] DEBUG io.netty.util.internal.PlatformDependent - maxDirectMemory: 2122317824 bytes (maybe)
+09:56:05.892 [main] DEBUG io.netty.util.internal.PlatformDependent - -Dio.netty.tmpdir: C:\Users\Eternity\AppData\Local\Temp (java.io.tmpdir)
+09:56:05.895 [main] DEBUG io.netty.util.internal.PlatformDependent - -Dio.netty.bitMode: 64 (sun.arch.data.model)
+09:56:05.901 [main] DEBUG io.netty.util.internal.PlatformDependent - Platform: Windows
+09:56:05.911 [main] DEBUG io.netty.util.internal.PlatformDependent - -Dio.netty.maxDirectMemory: -1 bytes
+09:56:05.914 [main] DEBUG io.netty.util.internal.PlatformDependent - -Dio.netty.uninitializedArrayAllocationThreshold: -1
+09:56:05.926 [main] DEBUG io.netty.util.internal.CleanerJava9 - java.nio.ByteBuffer.cleaner(): available
+09:56:05.929 [main] DEBUG io.netty.util.internal.PlatformDependent - -Dio.netty.noPreferDirect: false
+09:56:05.986 [main] DEBUG io.netty.util.internal.PlatformDependent - org.jctools-core.MpscChunkedArrayQueue: available
+09:56:06.094 [main] DEBUG io.netty.util.internal.InternalThreadLocalMap - -Dio.netty.threadLocalMap.stringBuilder.initialSize: 1024
+09:56:06.095 [main] DEBUG io.netty.util.internal.InternalThreadLocalMap - -Dio.netty.threadLocalMap.stringBuilder.maxSize: 4096
+09:56:07.061 [main] DEBUG io.netty.handler.ssl.JdkSslContext - Default protocols (JDK): [TLSv1.3, TLSv1.2] 
+09:56:07.062 [main] DEBUG io.netty.handler.ssl.JdkSslContext - Default cipher suites (JDK): [TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA, TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA, TLS_RSA_WITH_AES_128_GCM_SHA256, TLS_RSA_WITH_AES_128_CBC_SHA, TLS_RSA_WITH_AES_256_CBC_SHA, TLS_AES_128_GCM_SHA256, TLS_AES_256_GCM_SHA384]
+09:56:07.144 [main] DEBUG io.netty.util.concurrent.GlobalEventExecutor - -Dio.netty.globalEventExecutor.quietPeriodSeconds: 1
+09:56:07.238 [main] DEBUG io.netty.channel.MultithreadEventLoopGroup - -Dio.netty.eventLoopThreads: 8
+09:56:07.294 [main] DEBUG io.netty.channel.nio.NioEventLoop - -Dio.netty.noKeySetOptimization: false
+09:56:07.296 [main] DEBUG io.netty.channel.nio.NioEventLoop - -Dio.netty.selectorAutoRebuildThreshold: 512
+09:56:07.540 [main] DEBUG io.netty.buffer.PooledByteBufAllocator - -Dio.netty.allocator.numHeapArenas: 8
+09:56:07.541 [main] DEBUG io.netty.buffer.PooledByteBufAllocator - -Dio.netty.allocator.numDirectArenas: 8
+09:56:07.542 [main] DEBUG io.netty.buffer.PooledByteBufAllocator - -Dio.netty.allocator.pageSize: 8192
+09:56:07.543 [main] DEBUG io.netty.buffer.PooledByteBufAllocator - -Dio.netty.allocator.maxOrder: 9
+09:56:07.544 [main] DEBUG io.netty.buffer.PooledByteBufAllocator - -Dio.netty.allocator.chunkSize: 4194304
+09:56:07.545 [main] DEBUG io.netty.buffer.PooledByteBufAllocator - -Dio.netty.allocator.smallCacheSize: 256
+09:56:07.545 [main] DEBUG io.netty.buffer.PooledByteBufAllocator - -Dio.netty.allocator.normalCacheSize: 64
+09:56:07.546 [main] DEBUG io.netty.buffer.PooledByteBufAllocator - -Dio.netty.allocator.maxCachedBufferCapacity: 32768
+09:56:07.546 [main] DEBUG io.netty.buffer.PooledByteBufAllocator - -Dio.netty.allocator.cacheTrimInterval: 8192
+09:56:07.547 [main] DEBUG io.netty.buffer.PooledByteBufAllocator - -Dio.netty.allocator.cacheTrimIntervalMillis: 0
+09:56:07.548 [main] DEBUG io.netty.buffer.PooledByteBufAllocator - -Dio.netty.allocator.useCacheForAllThreads: false
+09:56:07.552 [main] DEBUG io.netty.buffer.PooledByteBufAllocator - -Dio.netty.allocator.maxCachedByteBuffersPerChunk: 1023
+09:56:07.606 [main] DEBUG io.netty.buffer.ByteBufUtil - -Dio.netty.allocator.type: pooled
+09:56:07.607 [main] DEBUG io.netty.buffer.ByteBufUtil - -Dio.netty.threadLocalDirectBufferSize: 0
+09:56:07.608 [main] DEBUG io.netty.buffer.ByteBufUtil - -Dio.netty.maxThreadLocalCharBufferSize: 16384
+09:56:08.555 [Forwarding newSession on session null to remote] DEBUG io.netty.channel.DefaultChannelId - -Dio.netty.processId: 1112 (auto-detected)
+09:56:08.567 [Forwarding newSession on session null to remote] DEBUG io.netty.util.NetUtil - -Djava.net.preferIPv4Stack: false
+09:56:08.568 [Forwarding newSession on session null to remote] DEBUG io.netty.util.NetUtil - -Djava.net.preferIPv6Addresses: false
+09:56:08.613 [Forwarding newSession on session null to remote] DEBUG io.netty.util.NetUtilInitializations - Loopback interface: lo (Software Loopback Interface 1, 127.0.0.1)
+09:56:08.619 [Forwarding newSession on session null to remote] DEBUG io.netty.util.NetUtil - Failed to get SOMAXCONN from sysctl and file \proc\sys\net\core\somaxconn. Default: 200
+09:56:08.743 [Forwarding newSession on session null to remote] DEBUG io.netty.channel.DefaultChannelId - -Dio.netty.machineId: 9c:ad:97:ff:fe:02:76:19 (auto-detected)
+09:56:09.018 [AsyncHttpClient-1-2] DEBUG io.netty.buffer.AbstractByteBuf - -Dio.netty.buffer.checkAccessible: true
+09:56:09.020 [AsyncHttpClient-1-2] DEBUG io.netty.buffer.AbstractByteBuf - -Dio.netty.buffer.checkBounds: true
+09:56:09.021 [AsyncHttpClient-1-2] DEBUG io.netty.util.ResourceLeakDetectorFactory - Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@19121a56
+09:56:09.143 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener - Using new Channel '[id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]' for 'POST' to '/session'
+09:56:09.215 [AsyncHttpClient-1-2] DEBUG io.netty.util.Recycler - -Dio.netty.recycler.maxCapacityPerThread: 4096
+09:56:09.227 [AsyncHttpClient-1-2] DEBUG io.netty.util.Recycler - -Dio.netty.recycler.ratio: 8
+09:56:09.232 [AsyncHttpClient-1-2] DEBUG io.netty.util.Recycler - -Dio.netty.recycler.chunkSize: 32
+09:56:09.236 [AsyncHttpClient-1-2] DEBUG io.netty.util.Recycler - -Dio.netty.recycler.blocking: false
+09:56:09.242 [AsyncHttpClient-1-2] DEBUG io.netty.util.Recycler - -Dio.netty.recycler.batchFastThreadLocalOnly: true
+09:56:11.395 [AsyncHttpClient-1-2] DEBUG io.netty.handler.codec.compression.Brotli - brotli4j not in the classpath; Brotli support will be unavailable.
+09:56:11.405 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Length: 336
+Content-Type: application/json; charset=utf-8
+host: localhost:8231
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 868
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:56:11.480 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:8231 for channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]
+09:56:11.939 [AsyncHttpClient-1-3] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener - Using new Channel '[id: 0xe917ec5f, L:/127.0.0.1:50071 - R:localhost/127.0.0.1:50060]' for 'GET' to '/json/version'
+09:56:11.959 [AsyncHttpClient-1-3] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /json/version HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+host: localhost:50060
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Security-Policy: frame-ancestors 'none'
+Content-Length: 425
+Content-Type: application/json; charset=UTF-8
+
+09:56:11.962 [AsyncHttpClient-1-3] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:50060 for channel [id: 0xe917ec5f, L:/127.0.0.1:50071 - R:localhost/127.0.0.1:50060]
+09:56:12.021 [main] DEBUG io.netty.util.internal.ThreadLocalRandom - -Dio.netty.initialSeedUniquifier: 0xcd11096befe2cb4f
+09:56:12.046 [AsyncHttpClient-1-4] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener - Using new Channel '[id: 0xe155cae1, L:/127.0.0.1:50072 - R:localhost/127.0.0.1:50060]' for 'GET' to '/devtools/browser/dc019ef5-33d2-41c2-afec-ddb315d1ea54'
+09:56:12.075 [AsyncHttpClient-1-4] DEBUG org.asynchttpclient.netty.handler.WebSocketHandler - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /devtools/browser/dc019ef5-33d2-41c2-afec-ddb315d1ea54 HTTP/1.1
+upgrade: websocket
+connection: upgrade
+sec-websocket-key: L1rOl/E6NdfrLvSiIaXAMg==
+sec-websocket-version: 13
+origin: http://localhost:50060
+host: localhost:50060
+accept: */*
+user-agent: AHC/2.1
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 101 WebSocket Protocol Handshake
+Upgrade: WebSocket
+Connection: Upgrade
+Sec-WebSocket-Accept: kJ41eo1IbG9cagrCv2zSejcxoB0=
+
+09:56:12.289 [Forwarding deleteAllCookies on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]' for 'DELETE' to 'http://localhost:8231/session/ddb62225cbc8873674dd3d6669b3866e/cookie'
+09:56:12.290 [Forwarding deleteAllCookies on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231] for DELETE '/session/ddb62225cbc8873674dd3d6669b3866e/cookie'
+09:56:12.339 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+DELETE /session/ddb62225cbc8873674dd3d6669b3866e/cookie HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Type: application/json; charset=utf-8
+host: localhost:8231
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 14
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:56:12.341 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:8231 for channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]
+09:56:12.394 [Forwarding setTimeout on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]' for 'POST' to 'http://localhost:8231/session/ddb62225cbc8873674dd3d6669b3866e/timeouts'
+09:56:12.395 [Forwarding setTimeout on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231] for POST '/session/ddb62225cbc8873674dd3d6669b3866e/timeouts'
+09:56:12.410 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session/ddb62225cbc8873674dd3d6669b3866e/timeouts HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Length: 23
+Content-Type: application/json; charset=utf-8
+host: localhost:8231
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 14
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:56:12.412 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:8231 for channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]
+09:56:12.432 [Forwarding get on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]' for 'POST' to 'http://localhost:8231/session/ddb62225cbc8873674dd3d6669b3866e/url'
+09:56:12.433 [Forwarding get on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231] for POST '/session/ddb62225cbc8873674dd3d6669b3866e/url'
+09:56:12.548 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:50060 : 1
+09:56:13.619 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:50060 : 1
+09:56:14.734 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:50060 : 1
+09:56:15.815 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:50060 : 1
+09:56:16.576 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session/ddb62225cbc8873674dd3d6669b3866e/url HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Length: 61
+Content-Type: application/json; charset=utf-8
+host: localhost:8231
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 14
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:56:16.577 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:8231 for channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]
+09:56:16.592 [Forwarding maximizeCurrentWindow on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]' for 'POST' to 'http://localhost:8231/session/ddb62225cbc8873674dd3d6669b3866e/window/maximize'
+09:56:16.593 [Forwarding maximizeCurrentWindow on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231] for POST '/session/ddb62225cbc8873674dd3d6669b3866e/window/maximize'
+09:56:16.928 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:50060 : 1
+09:56:17.112 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session/ddb62225cbc8873674dd3d6669b3866e/window/maximize HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Length: 3
+Content-Type: application/json; charset=utf-8
+host: localhost:8231
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:56:17.118 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:8231 for channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]
+09:56:17.874 [Forwarding getTitle on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]' for 'GET' to 'http://localhost:8231/session/ddb62225cbc8873674dd3d6669b3866e/title'
+09:56:17.875 [Forwarding getTitle on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231] for GET '/session/ddb62225cbc8873674dd3d6669b3866e/title'
+09:56:17.935 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /session/ddb62225cbc8873674dd3d6669b3866e/title HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Cache-Control: no-cache
+Content-Type: application/json; charset=utf-8
+host: localhost:8231
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 31
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:56:17.937 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:8231 for channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]
+09:56:17.969 [Forwarding findElement on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]' for 'POST' to 'http://localhost:8231/session/ddb62225cbc8873674dd3d6669b3866e/element'
+09:56:17.970 [Forwarding findElement on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231] for POST '/session/ddb62225cbc8873674dd3d6669b3866e/element'
+09:56:18.121 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:50060 : 1
+09:56:18.399 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session/ddb62225cbc8873674dd3d6669b3866e/element HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Length: 76
+Content-Type: application/json; charset=utf-8
+host: localhost:8231
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 126
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:56:18.400 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:8231 for channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]
+09:56:18.442 [Forwarding executeScript on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]' for 'POST' to 'http://localhost:8231/session/ddb62225cbc8873674dd3d6669b3866e/execute/sync'
+09:56:18.444 [Forwarding executeScript on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231] for POST '/session/ddb62225cbc8873674dd3d6669b3866e/execute/sync'
+09:56:18.750 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session/ddb62225cbc8873674dd3d6669b3866e/execute/sync HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Length: 203
+Content-Type: application/json; charset=utf-8
+host: localhost:8231
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 14
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:56:18.751 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:8231 for channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]
+09:56:18.782 [Forwarding findElement on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]' for 'POST' to 'http://localhost:8231/session/ddb62225cbc8873674dd3d6669b3866e/element'
+09:56:18.785 [Forwarding findElement on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231] for POST '/session/ddb62225cbc8873674dd3d6669b3866e/element'
+09:56:18.942 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session/ddb62225cbc8873674dd3d6669b3866e/element HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Length: 85
+Content-Type: application/json; charset=utf-8
+host: localhost:8231
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 126
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:56:18.943 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:8231 for channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]
+09:56:19.217 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:50060 : 1
+09:56:19.218 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:8231 : 1
+09:56:19.226 [Forwarding isElementDisplayed on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]' for 'POST' to 'http://localhost:8231/session/ddb62225cbc8873674dd3d6669b3866e/execute/sync'
+09:56:19.227 [Forwarding isElementDisplayed on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231] for POST '/session/ddb62225cbc8873674dd3d6669b3866e/execute/sync'
+09:56:19.559 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session/ddb62225cbc8873674dd3d6669b3866e/execute/sync HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Length: 48845
+Content-Type: application/json; charset=utf-8
+host: localhost:8231
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 14
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:56:19.561 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:8231 for channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]
+09:56:19.580 [Forwarding findElement on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]' for 'POST' to 'http://localhost:8231/session/ddb62225cbc8873674dd3d6669b3866e/element'
+09:56:19.591 [Forwarding findElement on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231] for POST '/session/ddb62225cbc8873674dd3d6669b3866e/element'
+09:56:19.635 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session/ddb62225cbc8873674dd3d6669b3866e/element HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Length: 85
+Content-Type: application/json; charset=utf-8
+host: localhost:8231
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 126
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:56:19.636 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:8231 for channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]
+09:56:19.684 [Forwarding getElementText on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]' for 'GET' to 'http://localhost:8231/session/ddb62225cbc8873674dd3d6669b3866e/element/f.E90650339977F3FCD0FFB8CEFD45DA59.d.19C790E256C7E6DFD464028529214E98.e.55/text'
+09:56:19.685 [Forwarding getElementText on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231] for GET '/session/ddb62225cbc8873674dd3d6669b3866e/element/f.E90650339977F3FCD0FFB8CEFD45DA59.d.19C790E256C7E6DFD464028529214E98.e.55/text'
+09:56:20.168 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /session/ddb62225cbc8873674dd3d6669b3866e/element/f.E90650339977F3FCD0FFB8CEFD45DA59.d.19C790E256C7E6DFD464028529214E98.e.55/text HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Cache-Control: no-cache
+Content-Type: application/json; charset=utf-8
+host: localhost:8231
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 24
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:56:20.170 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:8231 for channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]
+09:56:20.186 [Forwarding findElement on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]' for 'POST' to 'http://localhost:8231/session/ddb62225cbc8873674dd3d6669b3866e/element'
+09:56:20.192 [Forwarding findElement on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231] for POST '/session/ddb62225cbc8873674dd3d6669b3866e/element'
+09:56:20.290 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session/ddb62225cbc8873674dd3d6669b3866e/element HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Length: 78
+Content-Type: application/json; charset=utf-8
+host: localhost:8231
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 125
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:56:20.291 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:8231 for channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]
+09:56:20.302 [Forwarding clearElement on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]' for 'POST' to 'http://localhost:8231/session/ddb62225cbc8873674dd3d6669b3866e/element/f.E90650339977F3FCD0FFB8CEFD45DA59.d.19C790E256C7E6DFD464028529214E98.e.5/clear'
+09:56:20.303 [Forwarding clearElement on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231] for POST '/session/ddb62225cbc8873674dd3d6669b3866e/element/f.E90650339977F3FCD0FFB8CEFD45DA59.d.19C790E256C7E6DFD464028529214E98.e.5/clear'
+09:56:20.314 [AsyncHttpClient-1-1] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool - Entry count for : http://localhost:50060 : 1
+09:56:20.528 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session/ddb62225cbc8873674dd3d6669b3866e/element/f.E90650339977F3FCD0FFB8CEFD45DA59.d.19C790E256C7E6DFD464028529214E98.e.5/clear HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Length: 87
+Content-Type: application/json; charset=utf-8
+host: localhost:8231
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 14
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+09:56:20.530 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.channel.ChannelManager - Adding key: http://localhost:8231 for channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]
+09:56:20.540 [Forwarding findElement on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using pooled Channel '[id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231]' for 'POST' to 'http://localhost:8231/session/ddb62225cbc8873674dd3d6669b3866e/element'
+09:56:20.541 [Forwarding findElement on session ddb62225cbc8873674dd3d6669b3866e to remote] DEBUG org.asynchttpclient.netty.request.NettyRequestSender - Using open Channel [id: 0x4dab7c2e, L:/127.0.0.1:49999 - R:localhost/127.0.0.1:8231] for POST '/session/ddb62225cbc8873674dd3d6669b3866e/element'
+09:56:20.579 [AsyncHttpClient-1-2] DEBUG org.asynchttpclient.netty.handler.HttpHandler - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session/ddb62225cbc8873674dd3d6669b3866e/element HTTP/1.1
+User-Agent: selenium/4.11.0 (java windows)
+Content-Length: 78
+Content-Type: application/json; charset=utf-8
+host: localhost:8231
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 125
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
